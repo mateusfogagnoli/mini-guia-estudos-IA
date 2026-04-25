@@ -1,0 +1,194 @@
+{
+  "authors": [
+    {
+      "id": 1,
+      "name": "Alan Turing",
+      "nationality": "Britânico",
+      "born": 1912,
+      "died": 1954,
+      "bio": "Matemático e cientista da computação considerado o pai da computação teórica. Propôs o Teste de Turing como critério para avaliar inteligência em máquinas.",
+      "notable_work": "Computing Machinery and Intelligence (1950)"
+    },
+    {
+      "id": 2,
+      "name": "John McCarthy",
+      "nationality": "Americano",
+      "born": 1927,
+      "died": 2011,
+      "bio": "Cunhou o termo 'Inteligência Artificial' em 1956, na Conferência de Dartmouth. Criador da linguagem de programação LISP.",
+      "notable_work": "A Proposal for the Dartmouth Summer Research Project on AI (1955)"
+    },
+    {
+      "id": 3,
+      "name": "Geoffrey Hinton",
+      "nationality": "Britânico-Canadense",
+      "born": 1947,
+      "died": null,
+      "bio": "Pioneiro das redes neurais artificiais e do deep learning. Prêmio Nobel de Física 2024. Conhecido como o 'Padrinho da IA'.",
+      "notable_work": "Learning Representations by Back-propagating Errors (1986)"
+    },
+    {
+      "id": 4,
+      "name": "Yann LeCun",
+      "nationality": "Francês-Americano",
+      "born": 1960,
+      "died": null,
+      "bio": "Pioneiro em redes neurais convolucionais (CNNs). Chief AI Scientist da Meta. Prêmio Turing 2018 junto a Hinton e Bengio.",
+      "notable_work": "Gradient-Based Learning Applied to Document Recognition (1998)"
+    },
+    {
+      "id": 5,
+      "name": "Ashish Vaswani et al.",
+      "nationality": "Internacional (Google Brain)",
+      "born": null,
+      "died": null,
+      "bio": "Time de oito pesquisadores do Google que, em 2017, revolucionou o processamento de linguagem natural com a arquitetura Transformer.",
+      "notable_work": "Attention Is All You Need (2017)"
+    },
+    {
+      "id": 6,
+      "name": "Alex Krizhevsky, Ilya Sutskever & Geoffrey Hinton",
+      "nationality": "Canadense-Americano",
+      "born": null,
+      "died": null,
+      "bio": "Trio da Universidade de Toronto que criou a AlexNet, vencedora do ImageNet 2012 e marco do início da era moderna do deep learning.",
+      "notable_work": "ImageNet Classification with Deep CNNs (2012)"
+    },
+    {
+      "id": 7,
+      "name": "IBM Deep Blue Team",
+      "nationality": "Estados Unidos (IBM)",
+      "born": null,
+      "died": null,
+      "bio": "Equipe de pesquisadores da IBM responsável pelo desenvolvimento do supercomputador Deep Blue, que derrotou o campeão mundial de xadrez Garry Kasparov em 1997, marcando um ponto de virada na história da inteligência artificial.",
+      "notable_work": "Deep Blue vs Garry Kasparov (1997)"
+    }
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "name": "Fundamentos e Origens",
+      "era": "1940 – 1960",
+      "description": "Os primeiros conceitos de máquinas pensantes, o Teste de Turing e a Conferência de Dartmouth que batizou e formalizou o campo da IA.",
+      "color": "#6366f1"
+    },
+    {
+      "id": 2,
+      "name": "Era Clássica e Invernos da IA",
+      "era": "1960 – 1990",
+      "description": "Sistemas especialistas, lógica simbólica, LISP e Prolog seguidos pelos 'invernos da IA', períodos de ceticismo e cortes de financiamento.",
+      "color": "#0ea5e9"
+    },
+    {
+      "id": 3,
+      "name": "Machine Learning e Redes Neurais",
+      "era": "1980 – 2010",
+      "description": "O ressurgimento do aprendizado de máquina, a popularização do backpropagation e os primeiros sucessos das redes neurais convolucionais.",
+      "color": "#10b981"
+    },
+    {
+      "id": 4,
+      "name": "Deep Learning e Big Data",
+      "era": "2010 – 2017",
+      "description": "A explosão das redes profundas com GPUs, o marco do ImageNet 2012 (AlexNet) e o início da era moderna da IA aplicada.",
+      "color": "#f59e0b"
+    },
+    {
+      "id": 5,
+      "name": "IA Generativa e LLMs",
+      "era": "2017 – Presente",
+      "description": "A arquitetura Transformer como base dos grandes modelos de linguagem (GPT, BERT, Gemini) e a democratização da IA generativa.",
+      "color": "#ef4444"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Computing Machinery and Intelligence",
+      "author_id": 1,
+      "topic_id": 1,
+      "year": 1950,
+      "type": "paper",
+      "url": "https://phil.uchicago.edu/Proof%20Copies/Turing_1950.pdf",
+      "description": "O artigo fundador da IA, onde Turing propõe o Jogo da Imitação como critério para avaliar se uma máquina pode ser considerada inteligente.",
+      "relevance": "Fundacional"
+    },
+    {
+      "id": 2,
+      "title": "A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence",
+      "author_id": 2,
+      "topic_id": 1,
+      "year": 1955,
+      "type": "proposta",
+      "url": "https://jmc.stanford.edu/articles/dartmouth/dartmouth.pdf",
+      "description": "Proposta original da Conferência de Dartmouth de 1956, que oficializou o campo da IA, cunhou o termo Artificial Intelligence e reuniu os maiores nomes da área pela primeira vez.",
+      "relevance": "Fundacional"
+    },
+    {
+      "id": 3,
+      "title": "Learning Representations by Back-propagating Errors",
+      "author_id": 3,
+      "topic_id": 3,
+      "year": 1986,
+      "type": "paper",
+      "url": "https://www.iro.umontreal.ca/~vincentp/ift3395/lectures/backprop_old.pdf",
+      "description": "O artigo que popularizou o algoritmo de retropropagação (backpropagation), tornando viável o treinamento eficiente de redes neurais com múltiplas camadas ocultas.",
+      "relevance": "Alta"
+    },
+    {
+      "id": 4,
+      "title": "Gradient-Based Learning Applied to Document Recognition",
+      "author_id": 4,
+      "topic_id": 3,
+      "year": 1998,
+      "type": "paper",
+      "url": "http://vision.stanford.edu/cs598_spring07/papers/Lecun98.pdf",
+      "description": "Apresenta a LeNet-5, a primeira CNN de sucesso real, aplicada ao reconhecimento de dígitos manuscritos. Base de toda a arquitetura convolucional moderna.",
+      "relevance": "Alta"
+    },
+    {
+      "id": 5,
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+      "author_id": 6,
+      "topic_id": 4,
+      "year": 2012,
+      "type": "paper",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "description": "A AlexNet venceu o ImageNet 2012 com margem histórica, provando o poder das CNNs em GPUs e marcando oficialmente o início da era do deep learning.",
+      "relevance": "Revolucionária"
+    },
+    {
+      "id": 6,
+      "title": "Attention Is All You Need",
+      "author_id": 5,
+      "topic_id": 5,
+      "year": 2017,
+      "type": "paper",
+      "url": "https://arxiv.org/pdf/1706.03762.pdf",
+      "description": "Introduz a arquitetura Transformer baseada inteiramente em mecanismos de atenção, eliminando recorrência e convoluções. Base de todos os LLMs modernos: GPT, BERT, Gemini e Claude.",
+      "relevance": "Revolucionária"
+    },
+    {
+      "id": 7,
+      "title": "Artificial Intelligence Index Report 2024",
+      "author_id": 3,
+      "topic_id": 5,
+      "year": 2024,
+      "type": "relatório",
+      "url": "https://aiindex.stanford.edu/wp-content/uploads/2024/04/HAI_AI-Index-Report-2024.pdf",
+      "description": "Relatório anual do Stanford HAI com dados abrangentes sobre o estado atual da IA: benchmarks, investimentos, regulação, impacto no mercado de trabalho e tendências globais.",
+      "relevance": "Alta"
+    },
+    {
+      "id": 8,
+      "title": "Kasparov vs Deep Blue: o confronto que mudou a história",
+      "author_id": 7,
+      "topic_id": 2,
+      "year": 1997,
+      "type": "artigo",
+      "url": "https://www.chess.com/pt/article/view/kasparov-vs-deep-blue-o-confronto-que-mudou-a-historia",
+      "description": "Relato detalhado dos confrontos entre Garry Kasparov e o supercomputador Deep Blue. Em 1996, Kasparov venceu; em 1997, a máquina venceu o campeão mundial, simbolizando a primeira vez que um sistema de IA superou o melhor humano em xadrez clássico.",
+      "relevance": "Marco histórico"
+    }
+  ]
+}
